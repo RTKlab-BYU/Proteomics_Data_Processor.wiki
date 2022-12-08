@@ -13,7 +13,7 @@ On the system setting page (inside settings), the user determines which storage 
 ![image](https://user-images.githubusercontent.com/77813931/206517821-aa2459ba-8a80-4cab-b0c2-87fd68e51254.png)
 
 ### How it is restored:
-In the event of needing to restore the systemfiles (device failed, device migration, user errors, etc.), go to he system setting page (inside settings), choose the source device (where the backup is stored), Action type "Restore system file from backup" and how many days prior in the parameters ("0" is the default, means same day, "-1" would mean the prior day. e.g., a "-1" setting on a Tuesday would mean restore backup_Monday.7z. "0" is tricky as it depends on where the restoration happened after or before the backup, so it can be restoring today's backup or last week's backup).
+In the event of needing to restore the systemfiles (device failed, device migration, user errors, etc.), go to he system setting page (inside settings), choose the source device (where the backup is stored), Action type "Restore system file from backup" and how many days prior in the parameters ("-1" is the default, means previous day, "-1" would mean the prior day. e.g., a "-1" setting on a Tuesday would mean restore backup_Monday.7z. "0" is tricky as it depends on where the restoration happened after or before the backup, so it can be restoring today's backup or last week's backup).
 ![image](https://user-images.githubusercontent.com/77813931/206526828-fcbadb57-0214-4251-be8b-90b7be84826d.png)
 
 
