@@ -4,8 +4,6 @@ Under Construction
 
 **Before you begin this tutorial please make sure you have MS Connect completely working**
 
-![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/d462cc76-f164-4551-98c0-3dc553fe6b44)
-
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/0d82ac03-33d3-4074-85b5-5d935eaced73)
 
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/fa041d9a-0b4c-4ede-b2cf-b62927014102)
