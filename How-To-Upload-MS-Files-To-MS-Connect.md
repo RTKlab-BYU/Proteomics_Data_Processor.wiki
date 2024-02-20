@@ -19,6 +19,9 @@ You can download the uploader [Here](https://github.com/RTKlab-BYU/Raw_File_Uplo
 
 ![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/8e7352f8-a91c-40dd-b98c-6aee114a13d4)
 
+![image](https://github.com/RTKlab-BYU/Proteomics_Data_Processor/assets/94769317/0b64ee57-4284-42bb-81c7-d563057861eb)
+
+
 Run the setup Application
 
 
