@@ -18,13 +18,14 @@ The Key Features of Proteomics Data Processor include:
 The processing workflow connects MSConnect with third-party tools like FragPipe and
 DIANN for proteomics data analysis. Three components listed below are critical for the
 workflow :
-• Wrappers: The tool installed to MSConnect server that bridges between
+* Wrappers: The tool installed to MSConnect server that bridges between
 MSConnect third-party applications, and processors/worker.
-• Processors/worker: It is the Proteomics Data Processor that downloaded and
+* Processors/worker: It is the Proteomics Data Processor that downloaded and
 installed to the computer and is used to execute workflows configured in
 MSConnect server.
-• Processing Workflows: Define the structure and logic for MS file data processing
+* Processing Workflows: Define the structure and logic for MS file data processing
 using the processor/worker.
+
 The Proteomics Data Processor can be installed on multiple PC to create more node for
 Parallel Processing. This section provides a comprehensive guide for setting up the
 processing workflow after the MSConnect server has been initialized. Note that the
