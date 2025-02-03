@@ -1,3 +1,5 @@
+## Introduction ##
+
 Welcome to the Proteomics_Data_Processor wiki!
 
 The Proteomics Data Processor is a Windows-based application designed to integrate with
@@ -7,6 +9,8 @@ users with real time feedback on the quality of MS analysis, such as the number 
 and peptide identification to aid decision making process. This tool works in tandem with
 MSConnect to process the MS-based proteomics data. The program is built on C# with .net
 4.5.1 (same framework as Thermo Orbitrap Tribride) for Windows platform.
+
+User manual can be downloaded as a PDF from the following link. [MSconnect_UserManual_Lav_1213_clear.pdf](https://github.com/user-attachments/files/18134289/MSconnect_UserManual_Lav_1213_clear.pdf)
 
 The Key Features of Proteomics Data Processor include:
 * Seamless communication with MSConnect.
