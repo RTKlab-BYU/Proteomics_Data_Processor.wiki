@@ -18,7 +18,7 @@ The Key Features of Proteomics Data Processor include:
 * Designed for Windows systems with .NET Framework 4.5.1.
 * Command-line configuration for admins and user-friendly GUI for researchers.
 
-## 1. High-level overview ##
+## High-level overview ##
 
 The processing workflow connects MSConnect with third-party tools like FragPipe and
 DIANN for proteomics data analysis. Three components listed below are critical for the
