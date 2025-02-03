@@ -9,10 +9,10 @@ MSConnect to process the MS-based proteomics data. The program is built on C# wi
 4.5.1 (same framework as Thermo Orbitrap Tribride) for Windows platform.
 
 The Key Features of Proteomics Data Processor include:
-• Seamless communication with MSConnect.
-• Automation of data processing through desktop tools.
-• Designed for Windows systems with .NET Framework 4.5.1.
-• Command-line configuration for admins and user-friendly GUI for researchers.
+* Seamless communication with MSConnect.
+* Automation of data processing through desktop tools.
+* Designed for Windows systems with .NET Framework 4.5.1.
+* Command-line configuration for admins and user-friendly GUI for researchers.
 
 1. High-level overview
 The processing workflow connects MSConnect with third-party tools like FragPipe and
