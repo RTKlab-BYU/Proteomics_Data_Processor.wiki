@@ -36,6 +36,3 @@ Parallel Processing. This section provides a comprehensive guide for setting up 
 processing workflow after the MSConnect server has been initialized. Note that the
 Proteomics Data Processor is also referred to as Processing application, or Processing
 worker.
-
-Download runtime-desktop-6.0.14-windows
-https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.14-windows-x64-installer?cid=getdotnetcore
